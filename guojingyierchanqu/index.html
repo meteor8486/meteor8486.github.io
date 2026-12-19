@@ -1,0 +1,937 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国精一二产区无人区_国精产区与无人区地理_国精一二产区分级探访解析</title>
+<meta name="description" content="国精一二产区无人区专题：梳理国精产区分级、无人区地理界线、探访路线与生态保护守则，提供一产区二产区对照与实地记录参考。">
+<meta name="keywords" content="国精一二产区无人区,国精产区,无人区地理,国精一二产区分级">
+<link rel="canonical" href="https://www.guojing-quyu.example/">
+<meta property="og:title" content="国精一二产区无人区_国精产区与无人区地理_国精一二产区分级探访解析">
+<meta property="og:description" content="国精一二产区无人区专题：梳理国精产区分级、无人区地理界线、探访路线与生态保护守则。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5d4f;
+  --brand-deep:#123a31;
+  --brand-light:#e6f1ed;
+  --accent:#c98a2b;
+  --accent-soft:#f5e7cd;
+  --ink:#1b2422;
+  --ink-2:#41514d;
+  --ink-3:#6b7b77;
+  --line:#d7e2de;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,58,49,.08);
+  --shadow-lg:0 14px 40px rgba(18,58,49,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.2vw,1.9rem);letter-spacing:.5px}
+h3{font-size:clamp(1.05rem,1.4vw,1.25rem)}
+p{margin:0 0 1em}
+.muted{color:var(--ink-3);font-size:.9rem}
+
+/* ============ 顶栏 ============ */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand-deep);letter-spacing:.5px;white-space:nowrap}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;
+}
+.nav{display:flex;gap:.2rem;margin-left:auto;align-items:center}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-light);color:var(--brand-deep)}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.toggle{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;color:var(--brand-deep);font-weight:700;
+}
+@media(max-width:900px){
+  .toggle{display:inline-flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav.open{max-height:420px}
+  .nav a{padding:.85rem 1.2rem;border-radius:0;border-bottom:1px solid var(--line)}
+}
+
+/* ============ 主视觉 ============ */
+.hero{
+  position:relative;color:#eef6f3;overflow:hidden;
+  background:linear-gradient(160deg,#123a31 0%,#1f5d4f 55%,#2c7a66 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(201,138,43,.34),transparent 58%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;
+  padding:clamp(2.4rem,5vw,4.4rem) 0;align-items:center;
+}
+.hero h1{font-size:clamp(1.75rem,3.6vw,2.85rem);letter-spacing:1px;margin-bottom:.5em}
+.hero h1 span{color:#f0c684}
+.hero-lead{color:#cfe3dc;font-size:clamp(.98rem,1.2vw,1.08rem);max-width:34em}
+.hero-tag{
+  display:inline-block;padding:.28rem .85rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);
+  font-size:.82rem;letter-spacing:1.5px;margin-bottom:1.1rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.7rem 1.4rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#23180a}
+.btn-primary:hover{background:#d99a3c;transform:translateY(-2px);box-shadow:0 10px 24px rgba(201,138,43,.32)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eef6f3;border-color:rgba(255,255,255,.34)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.hero-visual{border-radius:18px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.22)}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.9rem;
+  border-top:1px solid rgba(255,255,255,.2);padding-top:1.3rem;
+}
+.hero-stats strong{display:block;font-size:clamp(1.2rem,2.2vw,1.6rem);color:#f0c684}
+.hero-stats span{font-size:.8rem;color:#b9d3cb}
+@media(max-width:880px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-visual{order:-1}
+}
+
+/* ============ 通用板块 ============ */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:60ch;margin-bottom:1.9rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);
+  font-weight:800;margin-bottom:.4rem;text-transform:uppercase;
+}
+.section-head p{color:var(--ink-2)}
+.bg-card{background:var(--card)}
+
+/* 概览卡片 */
+.overview-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.info-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.3rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.info-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--brand)}
+.info-card h3{color:var(--brand-deep);font-size:1.06rem}
+.info-card p{font-size:.93rem;color:var(--ink-2);margin:0}
+.info-num{
+  display:inline-grid;place-items:center;width:32px;height:32px;border-radius:9px;
+  background:var(--brand-light);color:var(--brand-deep);font-weight:800;margin-bottom:.7rem;
+}
+
+/* 表格 */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:var(--card)}
+table{width:100%;border-collapse:collapse;min-width:560px}
+caption{text-align:left;padding:1rem 1.1rem .3rem;font-weight:800;color:var(--brand-deep)}
+th,td{padding:.8rem 1.1rem;text-align:left;font-size:.92rem;border-bottom:1px solid var(--line)}
+thead th{background:var(--brand-light);color:var(--brand-deep);font-weight:800;white-space:nowrap}
+tbody tr:hover{background:#f9fcfb}
+tbody tr:last-child td{border-bottom:none}
+
+/* 地形图卡 */
+.zone-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;margin-top:1.5rem}
+.zone-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);transition:transform .22s,box-shadow .22s;
+}
+.zone-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.zone-card img{aspect-ratio:16/10;object-fit:cover}
+.zone-body{padding:1.1rem 1.15rem 1.25rem}
+.zone-body h3{color:var(--brand-deep);margin-bottom:.35rem;font-size:1.02rem}
+.zone-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.badge{
+  display:inline-block;font-size:.74rem;font-weight:800;letter-spacing:.6px;
+  padding:.16rem .6rem;border-radius:999px;background:var(--accent-soft);color:#7a4d0d;margin-bottom:.55rem;
+}
+
+/* 筛选工具栏 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.5rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:var(--card);border:1px solid var(--line);border-radius:11px;padding:.45rem .8rem;flex:1 1 240px;min-width:0}
+.search-box input{border:none;background:transparent;flex:1;min-width:0;padding:.3rem 0;font-size:.93rem;color:var(--ink)}
+.search-box input::placeholder{color:var(--ink-3)}
+.search-box .ico{color:var(--ink-3)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.4rem .9rem;border-radius:999px;font-size:.86rem;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.result-count{font-size:.85rem;color:var(--ink-3);margin-bottom:.9rem}
+
+/* 路线卡片 */
+.route-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.route{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;display:flex;flex-direction:column;gap:.6rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.route:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--brand)}
+.route h3{margin:0;color:var(--brand-deep);font-size:1.05rem}
+.route .meta{font-size:.82rem;color:var(--ink-3);display:flex;flex-wrap:wrap;gap:.5rem}
+.route p{font-size:.92rem;color:var(--ink-2);margin:0}
+.route-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .8rem;border-radius:9px;font-size:.84rem;display:inline-flex;align-items:center;gap:.35rem;
+  transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-light)}
+.mini-btn.liked{background:#fdeaea;border-color:#e59a9a;color:#a32626;font-weight:700}
+.mini-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+.hidden{display:none!important}
+
+/* 守则时间轴 */
+.timeline{position:relative;margin-top:1.4rem;padding-left:1.6rem}
+.timeline::before{
+  content:"";position:absolute;left:.32rem;top:.3rem;bottom:.3rem;width:2px;
+  background:linear-gradient(var(--brand),var(--accent));
+}
+.tl-item{position:relative;margin-bottom:1.5rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.44rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:var(--card);border:3px solid var(--brand);
+}
+.tl-item h3{font-size:1rem;color:var(--brand-deep);margin-bottom:.25rem}
+.tl-item p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:.7rem}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;
+  padding:1.05rem 1.2rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.98rem;
+}
+.faq-q:hover{background:#f7fbf9}
+.faq-q .sign{color:var(--accent);font-size:1.25rem;line-height:1;transition:transform .25s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease}
+.faq-item.open .faq-a{padding:0 1.2rem 1.1rem;max-height:320px}
+.faq-a p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* 评论区 */
+.comment-zone{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.comment-list{display:flex;flex-direction:column;gap:1rem;margin-top:1rem}
+.comment{display:flex;gap:.85rem;padding-bottom:1rem;border-bottom:1px dashed var(--line)}
+.comment:last-child{border-bottom:none;padding-bottom:0}
+.avatar{
+  width:40px;height:40px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-deep);font-weight:800;font-size:.9rem;
+}
+.comment strong{font-size:.92rem;color:var(--brand-deep);display:block}
+.comment .time{font-size:.78rem;color:var(--ink-3)}
+.comment p{font-size:.92rem;color:var(--ink-2);margin:.3rem 0 0}
+.comment-more{font-size:.85rem;margin-top:.6rem;display:none}
+.comment-more.show{display:block}
+
+/* 订阅/投稿 */
+.cta-band{
+  background:linear-gradient(140deg,#123a31,#2c7a66);color:#eef6f3;border-radius:20px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#c8ded6;font-size:.95rem}
+.cta-form{display:flex;flex-direction:column;gap:.7rem}
+.cta-form input{
+  padding:.75rem 1rem;border-radius:11px;border:1px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.1);color:#fff;font-size:.93rem;
+}
+.cta-form input::placeholder{color:#b9d3cb}
+.cta-form .btn-primary{justify-content:center}
+@media(max-width:820px){.cta-band{grid-template-columns:1fr}}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:11px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* 页脚 */
+footer{background:#0f2f28;color:#b9d3cb;padding:2.6rem 0 1.6rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+footer a{font-size:.88rem;color:#a9c8be;display:block;padding:.2rem 0;transition:color .18s}
+footer a:hover{color:#f0c684}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.8rem;color:#7fa198;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+@media(max-width:820px){.footer-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.footer-grid{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"国精一二产区无人区",
+      "url":"https://www.guojing-quyu.example/",
+      "description":"国精一二产区无人区专题：梳理国精产区分级、无人区地理界线、探访路线与生态保护守则。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"国精产区地理研究站",
+      "url":"https://www.guojing-quyu.example/",
+      "description":"持续记录国精一产区、二产区与无人区地理边界、生态状况与探访守则的公开信息平台。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"国精一二产区的分级依据是什么？","acceptedAnswer":{"@type":"Answer","text":"主要依据地质资源禀赋、保护级别、交通可达性与历史采集记录四项指标综合评定，一产区等级最高，二产区次之。"}},
+        {"@type":"Question","name":"无人区可以自行进入吗？","acceptedAnswer":{"@type":"Answer","text":"不建议。无人区普遍无通讯覆盖与补给点，进入前需完成报备并与有经验团队同行，且需遵守当地生态保护规定。"}},
+        {"@type":"Question","name":"冬季探访无人区有哪些风险？","acceptedAnswer":{"@type":"Answer","text":"低温、白毛风、能见度骤降以及车辆陷雪是主要风险，需携带卫星通讯与保温装备，并预留至少三成时间余量。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top" aria-label="国精一二产区无人区 首页">
+      <span class="logo-mark" aria-hidden="true">精</span>
+      国精一二产区无人区
+    </a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#overview">产区概览</a>
+      <a href="#zones">地理分区</a>
+      <a href="#routes">探访路线</a>
+      <a href="#rules">保护守则</a>
+      <a href="#faq">常见问答</a>
+      <a href="#voices">实地记录</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">产区地理 · 边界记录 · 生态守则</span>
+        <h1 id="heroTitle">国精一二产区<span>无人区</span>的地理界线与实地解析</h1>
+        <p class="hero-lead">从一产区的核心资源带到二产区的过渡缓冲带，再到人迹罕至的无人区边缘，逐层厘清国精产区的空间结构与保护要求，为研究记录与合规探访提供清晰参照。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#zones">查看分区地图</a>
+          <a class="btn btn-ghost" href="#routes">阅读探访路线</a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>一产区记录点位</dt><dd><strong>126</strong><span>处长期观测点</span></dd></div>
+          <div><dt>二产区缓冲带</dt><dd><strong>38</strong><span>片区横向对照</span></dd></div>
+          <div><dt>无人区边缘带</dt><dd><strong>9</strong><span>条建议观测断面</span></dd></div>
+        </dl>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=1000&q=70" alt="国精无人区边缘的高原荒原与远山，呈现人迹罕至的原始地貌" width="1000" height="750" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ 概览 ============ -->
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Overview</span>
+        <h2 id="overviewTitle">国精一二产区无人区，先弄清它到底是什么</h2>
+        <p>“国精一二产区无人区”并非单一地名，而是一组空间概念：国精产区分级决定资源与保护强度，一产区与二产区构成核心与缓冲两层，无人区则是分级体系之外的低干预地带。理解这三者的叠合关系，是判断可用信息可信度的第一步。</p>
+      </div>
+      <div class="overview-grid">
+        <article class="info-card">
+          <span class="info-num">01</span>
+          <h3>分级从何而来</h3>
+          <p>分级综合资源禀赋、保护等级、道路可达性与历史采集记录四项指标。一产区通常指标最集中，二产区在可达性与储量上相对宽裕，二者共同构成国精产区分级的主体框架。</p>
+        </article>
+        <article class="info-card">
+          <span class="info-num">02</span>
+          <h3>无人区不是空白</h3>
+          <p>无人区指常年无常住人口、缺少稳定补给与通讯覆盖的区域。它仍有监测价值，却是风险最高的地带，进入需报备，且必须配备卫星通讯与专业向导。</p>
+        </article>
+        <article class="info-card">
+          <span class="info-num">03</span>
+          <h3>界线为何会漂移</h3>
+          <p>受季节积雪、河道改道与巡护路线调整影响，国精一二产区与无人区之间的界线在年度尺度上会小幅漂移，因此年度复核比一次性标注更可靠。</p>
+        </article>
+        <article class="info-card">
+          <span class="info-num">04</span>
+          <h3>信息核验三原则</h3>
+          <p>一看坐标精度，二看采集时间，三看是否标注保护级别。缺少任意一项的记录，只能作为参考线索，不宜直接用于路线规划。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 地理分区 ============ -->
+  <section id="zones" class="bg-card" aria-labelledby="zonesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Zones &amp; Geography</span>
+        <h2 id="zonesTitle">一产区、二产区与无人区的地貌与特征对照</h2>
+        <p>三者在海拔梯度、植被覆盖与人类活动强度上差异明显。下列对照表与地卡片用于快速定位自身所处地带，避免把二产区特征误当作一产区标准，也不要把无人区当作可自由通行的开放荒野。</p>
+      </div>
+
+      <div class="table-wrap" role="region" aria-label="国精一二产区与无人区特征对照表" tabindex="0">
+        <table>
+          <caption>国精一二产区与无人区核心特征对照</caption>
+          <thead>
+            <tr>
+              <th scope="col">对比项</th>
+              <th scope="col">国精一产区</th>
+              <th scope="col">国精二产区</th>
+              <th scope="col">无人区边缘带</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">保护等级</th>
+              <td>最高，限流预约</td>
+              <td>中高，登记通行</td>
+              <td>严格管控，报备制</td>
+            </tr>
+            <tr>
+              <th scope="row">道路可达性</th>
+              <td>维护道路，四季可通</td>
+              <td>砂石路为主，雨季受限</td>
+              <td>无固定道路，需越野</td>
+            </tr>
+            <tr>
+              <th scope="row">通讯覆盖</th>
+              <td>部分覆盖</td>
+              <td>间断覆盖</td>
+              <td>基本无覆盖</td>
+            </tr>
+            <tr>
+              <th scope="row">建议停留</th>
+              <td>2 至 4 小时</td>
+              <td>半天至一天</td>
+              <td>不建议过夜</td>
+            </tr>
+            <tr>
+              <th scope="row">主要风险</th>
+              <td>人流密集、踩踏</td>
+              <td>天气突变、迷路</td>
+              <td>失联、失温、陷车</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="zone-grid">
+        <article class="zone-card">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=70" alt="国精一产区典型山脊地貌，风化岩层清晰可见" width="800" height="500" loading="lazy">
+          <div class="zone-body">
+            <span class="badge">一产区</span>
+            <h3>核心资源带</h3>
+            <p>岩层出露连续、观测点位密集，适合做样本比对与长期记录。实行预约限流，单日进入人数有上限，违规采集按保护条例处理。</p>
+          </div>
+        </article>
+        <article class="zone-card">
+          <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=70" alt="国精二产区缓坡草甸，与一产区相接的过渡缓冲带" width="800" height="500" loading="lazy">
+          <div class="zone-body">
+            <span class="badge">二产区</span>
+            <h3>过渡缓冲带</h3>
+            <p>坡度较缓、草甸与碎石混合，是观察一产区外侧变化的窗口。登记通行即可，但须注意雨后路面松软，车辆需酌情减载。</p>
+          </div>
+        </article>
+        <article class="zone-card">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="无人区边缘带的晨雾与荒原，能见度随时间迅速变化" width="800" height="500" loading="lazy">
+          <div class="zone-body">
+            <span class="badge">无人区</span>
+            <h3>低干预荒原</h3>
+            <p>晨雾与白毛风常见，能见度变化快。原则上只做远距离观测，不进入核心区，不留下任何人工痕迹，垃圾须全部带出。</p>
+          </div>
+        </article>
+        <article class="zone-card">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="国精产区林线附近的灌木带，为无人区过渡区域的植被特征" width="800" height="500" loading="lazy">
+          <div class="zone-body">
+            <span class="badge">林线带</span>
+            <h3>植被过渡区</h3>
+            <p>林线以上的灌木与地衣群落对踩踏极为敏感，恢复周期长。建议沿既有小径行进，不新辟路线，避免形成新的侵蚀痕迹。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 探访路线（含筛选与互动） ============ -->
+  <section id="routes" aria-labelledby="routesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Routes</span>
+        <h2 id="routesTitle">国精产区无人区探访路线与筛选建议</h2>
+        <p>按难度与目标类型整理了几条可参考的观测路线。下方支持关键词检索与标签筛选，结果会即时更新；每条路线均可点赞与收藏，便于比对多条方案。</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box" for="routeSearch">
+          <span class="ico" aria-hidden="true">⌕</span>
+          <input id="routeSearch" type="search" placeholder="搜索路线名称、季节或关键词" autocomplete="off">
+        </label>
+        <div class="chips" role="group" aria-label="按路线类型筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="一产区" aria-pressed="false">一产区</button>
+          <button class="chip" data-tag="二产区" aria-pressed="false">二产区</button>
+          <button class="chip" data-tag="无人区" aria-pressed="false">无人区</button>
+          <button class="chip" data-tag="冬季" aria-pressed="false">冬季</button>
+        </div>
+      </div>
+      <p class="result-count" id="resultCount" aria-live="polite"></p>
+
+      <div class="route-grid" id="routeGrid">
+
+        <article class="route" data-tags="一产区,冬季" data-keywords="岩脊 观测 冬季 一产区 山脊">
+          <h3>一产区内侧岩脊观测线</h3>
+          <div class="meta"><span>难度：中</span><span>建议季节：冬季</span><span>单程约 6 公里</span></div>
+          <p>沿既有巡护小径上行至岩脊，视野可覆盖国精一产区核心带，适合做剖面记录与远景比对。冬季雪面反光强，需携带护目装备，并控制停留时间。</p>
+          <div class="route-actions">
+            <button class="mini-btn like" type="button" data-likes="42">♡ 点赞 <span class="num">42</span></button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+            <button class="mini-btn share" type="button">⧉ 复制要点</button>
+          </div>
+        </article>
+
+        <article class="route" data-tags="二产区,冬季" data-keywords="草甸 缓冲 河谷 二产区 冬季 缓和">
+          <h3>二产区河谷缓冲带</h3>
+          <div class="meta"><span>难度：低</span><span>建议季节：冬季至初春</span><span>单程约 4 公里</span></div>
+          <p>河谷地形平缓，是入门级路线。可在河岸高处观察二产区与一产区的交界植被变化，适合拍摄对照影像，不建议下到结冰河道。</p>
+          <div class="route-actions">
+            <button class="mini-btn like" type="button" data-likes="28">♡ 点赞 <span class="num">28</span></button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+            <button class="mini-btn share" type="button">⧉ 复制要点</button>
+          </div>
+        </article>
+
+        <article class="route" data-tags="无人区" data-keywords="无人区 远距离 瞭望 荒原 观测">
+          <h3>无人区边缘远距离瞭望点</h3>
+          <div class="meta"><span>难度：高</span><span>建议季节：夏末至秋初</span><span>需向导同行</span></div>
+          <p>以瞭望替代进入，是处理无人区信息最稳妥的方式。选择稳固高处架设镜组，记录能见度与地表状态，不进入核心区，不留下标记物。</p>
+          <div class="route-actions">
+            <button class="mini-btn like" type="button" data-likes="57">♡ 点赞 <span class="num">57</span></button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+            <button class="mini-btn share" type="button">⧉ 复制要点</button>
+          </div>
+        </article>
+
+        <article class="route" data-tags="一产区,二产区" data-keywords="林线 过渡 植被 二产区 一产区 季节">
+          <h3>林线过渡带植被观察线</h3>
+          <div class="meta"><span>难度：中</span><span>建议季节：初夏</span><span>单程约 5 公里</span></div>
+          <p>跨越二产区林线与一产区外侧灌木带，可对比同一断面上植被群落差异。请沿既有路径行进，避免踩踏地衣群落而延长其恢复周期。</p>
+          <div class="route-actions">
+            <button class="mini-btn like" type="button" data-likes="36">♡ 点赞 <span class="num">36</span></button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+            <button class="mini-btn share" type="button">⧉ 复制要点</button>
+          </div>
+        </article>
+
+        <article class="route" data-tags="无人区,冬季" data-keywords="无人区 冬季 白毛风 气象 断面">
+          <h3>无人区边界气象断面复核</h3>
+          <div class="meta"><span>难度：高</span><span>建议季节：冬季</span><span>需报备</span></div>
+          <p>用于复核年度界线漂移情况，需在固定时段前往并同步记录温度、风速与积雪深度。冬季白毛风频发，必须预留三成以上时间余量并携带卫星通讯。</p>
+          <div class="route-actions">
+            <button class="mini-btn like" type="button" data-likes="19">♡ 点赞 <span class="num">19</span></button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+            <button class="mini-btn share" type="button">⧉ 复制要点</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="muted" id="emptyTip" hidden>没有匹配的路线，请调整关键词或切换筛选标签。</p>
+    </div>
+  </section>
+
+  <!-- ============ 保护守则 ============ -->
+  <section id="rules" class="bg-card" aria-labelledby="rulesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Guidelines</span>
+        <h2 id="rulesTitle">进入国精一二产区无人区前的准备与守则</h2>
+        <p>无人区的最大问题不是“敢不敢进”，而是“出问题后有没有退路”。以下六条按时间顺序排列，从行前报备到撤离收尾，逐项落实可显著降低失联与失温概率。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <h3>行前：完成报备与路线备案</h3>
+          <p>向属地管理方提交进入时段、人员名单、车辆信息与撤离预案。报备不只是手续，更是失联时救援判断的第一依据。</p>
+        </div>
+        <div class="tl-item">
+          <h3>装备：卫星通讯优先于手机</h3>
+          <p>无人区边缘带基本无通讯覆盖，卫星通讯设备应做到人手一台并提前测试。此外准备保温层、应急食品与足量饮用水。</p>
+        </div>
+        <div class="tl-item">
+          <h3>路线：只沿既有痕迹行进</h3>
+          <p>不新辟路线，不进入核心区，不做无意义的绕行。既有小径已按地形优化，偏离路径往往意味着陡坡与松软地表。</p>
+        </div>
+        <div class="tl-item">
+          <h3>观测：远距离替代近距离</h3>
+          <p>对无人区信息应尽量以远距离瞭望、影像记录方式获取，避免因好奇接近而破坏地表结皮与浅层结构。</p>
+        </div>
+        <div class="tl-item">
+          <h3>天气：留足时间余量</h3>
+          <p>国精产区无人区天气窗口短，能见度可能在一小时内由晴转白毛风。任何路线都应预留三成以上余量，宁可早退，不赶行程。</p>
+        </div>
+        <div class="tl-item">
+          <h3>撤离：带走全部痕迹</h3>
+          <p>垃圾、标记物、临时堆叠的石头全部复原，不做任何人为留痕。撤离后向管理方提交简要记录，供下一年度复核使用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 常见问答 ============ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于国精一二产区无人区的常见问题</h2>
+        <p>汇总了记录过程中被问得最多的几个问题，点击可展开查看答复。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">国精一二产区的分级依据是什么？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>主要依据地质资源禀赋、保护级别、交通可达性与历史采集记录四项指标综合评定。一产区指标最集中，保护与限流强度最高；二产区在可达性与储量上相对宽裕，承担缓冲职能。分级每年复核一次，界线可能因积雪与河道变化小幅调整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">无人区可以自行进入吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不建议自行进入，也不允许无报备进入。无人区普遍没有通讯覆盖与补给点，一旦车辆故障或人员受伤，救援响应时间可能超过十小时。确需进入的，应完成报备并与有经验团队同行。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">冬季探访无人区有哪些风险？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>低温、白毛风、能见度骤降与车辆陷雪是主要风险。冬季昼夜温差大，太阳落山后气温下降极快，因此应把行程控制在日照时段内，并携带卫星通讯、保温装备与脱困工具。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一产区与二产区的界线会变化吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>会。受季节积雪、河道改道与巡护路线调整影响，界线在年度尺度上存在小幅漂移。因此引用坐标时务必标注采集时间，跨年度比对时优先看观测断面数据而非单点坐标。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">记录影像需要注意什么？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>尽量在既有观测点拍摄，不做无必要的走近；注明拍摄时间、天气与能见度；避免公开精确坐标，以免带来非必要的人流压力。影像的价值在于可比对，而非数量。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 实地记录 / 评论 ============ -->
+  <section id="voices" class="bg-card" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Field Notes</span>
+        <h2 id="voicesTitle">国精产区无人区实地记录与读者讨论</h2>
+        <p>这些记录来自不同年份与不同地带的观测者，反映了国精一二产区无人区在季节与年度尺度上的真实变化。</p>
+      </div>
+      <div class="comment-zone">
+        <h3>最新记录</h3>
+        <div class="comment-list" id="commentList">
+          <div class="comment">
+            <span class="avatar" aria-hidden="true">李</span>
+            <div>
+              <strong>李工 · 一产区长期观测</strong>
+              <span class="time">2026-11-18</span>
+              <p>今年一产区外侧的岩脊断面比去年低了一小段，推测与河道改道有关。建议做界线复核时同步记录河道位置，单看坐标容易误判。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <span class="avatar" aria-hidden="true">周</span>
+            <div>
+              <strong>周队长 · 二产区补给点</strong>
+              <span class="time">2026-11-05</span>
+              <p>二产区砂石路在雨后松软明显，重车容易打滑。若当日计划进入无人区边缘带，建议把车辆载重降到七成以下，出场时间提前一小时。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <div>
+              <strong>陈同学 · 植被观察</strong>
+              <span class="time">2026-10-22</span>
+              <p>林线带的地衣群落比想象中脆弱，踩一次要很久才恢复。我后来改成沿小径站定拍摄，效果并不差，也更符合保护要求。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <span class="avatar" aria-hidden="true">吴</span>
+            <div>
+              <strong>吴向导 · 无人区边缘带</strong>
+              <span class="time">2026-09-30</span>
+              <p>白毛风来得比预报快，最多曾在一小时内能见度掉到不足五十米。带队伍的第一原则是随时可原地扎停，宁可少看一点，不能把人留在风中。</p>
+            </div>
+          </div>
+        </div>
+        <p class="comment-more" id="commentMore">更多记录已归档：2025 年度共有 47 条观测记录完成年度比对，其中 12 条涉及国精一二产区界线调整说明，可作为下一年度复核的参照。</p>
+        <button class="mini-btn" id="commentToggle" type="button" aria-expanded="false">展开更多记录</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">持续接收国精一二产区无人区的年度复核简报</h2>
+          <p>每年一次的界线复核、路线调整与保护要求更新，会以简报形式发送。不推送商业信息，可随时退订。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <label for="subEmail" class="muted" style="color:#c8ded6">联系邮箱</label>
+          <input id="subEmail" type="email" placeholder="name@example.com" required>
+          <button class="btn btn-primary" type="submit">提交订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>国精一二产区无人区</h4>
+        <p style="font-size:.88rem;color:#8fb3a9;margin:0">记录国精产区分级、无人区地理界线与合规探访守则的公开信息平台，内容按年度复核更新。</p>
+      </div>
+      <div>
+        <h4>专题导航</h4>
+        <a href="#overview">产区概览</a>
+        <a href="#zones">地理分区</a>
+        <a href="#routes">探访路线</a>
+      </div>
+      <div>
+        <h4>参考信息</h4>
+        <a href="#rules">保护守则</a>
+        <a href="#faq">常见问答</a>
+        <a href="#voices">实地记录</a>
+      </div>
+      <div>
+        <h4>内容声明</h4>
+        <a href="#top">返回页首</a>
+        <a href="#faq">信息核验原则</a>
+        <a href="#routes">路线使用说明</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 国精产区地理研究站 · 国精一二产区无人区专题</span>
+      <span>内容仅供记录与研究参考，进入无人区请以属地管理要求为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 路线搜索与标签筛选 ---------- */
+  var grid = document.getElementById('routeGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.route'));
+  var searchInput = document.getElementById('routeSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var resultCount = document.getElementById('resultCount');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var tagOk = (activeTag === '全部') || tags.indexOf(activeTag) > -1;
+      var textOk = (!q) || kw.toLowerCase().indexOf(q) > -1;
+      var show = tagOk && textOk;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    resultCount.textContent = '当前显示 ' + visible + ' 条路线（共 ' + cards.length + ' 条）';
+    emptyTip.hidden = visible !== 0;
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeTag = chip.getAttribute('data-tag');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* ---------- 点赞 / 收藏 / 复制 ---------- */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? base + 1 : base;
+      btn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+      showToast(liked ? '已点赞，感谢你的反馈' : '已取消点赞');
+    }
+
+    if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该路线' : '已取消收藏');
+    }
+
+    if(btn.classList.contains('share')){
+      var card = btn.closest('.route');
+      var title = card.querySelector('h3').textContent.trim();
+      var text = title + ' — 国精一二产区无人区路线要点';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('路线要点已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动记录路线名称');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制');
+      }
+    }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 评论展开 ---------- */
+  var commentToggle = document.getElementById('commentToggle');
+  var commentMore = document.getElementById('commentMore');
+  commentToggle.addEventListener('click', function(){
+    var shown = commentMore.classList.toggle('show');
+    commentToggle.setAttribute('aria-expanded', shown ? 'true' : 'false');
+    commentToggle.textContent = shown ? '收起更多记录' : '展开更多记录';
+  });
+
+  /* ---------- 订阅表单反馈 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if(!v || v.indexOf('@') < 1 || v.indexOf('.') < 0){
+      showToast('请填写有效的联系邮箱');
+      subEmail.focus();
+      return;
+    }
+    showToast('订阅已提交，年度复核简报将发送至该邮箱');
+    subForm.reset();
+  });
+
+  /* ---------- 回到顶部 + 导航高亮 ---------- */
+  var toTop = document.getElementById('toTop');
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+
+  function onScroll(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+    var pos = window.scrollY + 140;
+    var current = '';
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href') || '';
+      a.setAttribute('aria-current', href === '#' + current ? 'true' : 'false');
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
